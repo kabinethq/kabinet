@@ -1,0 +1,5 @@
+{
+    "name": "kabinet/kabinet",
+    "description": "Build business applications in Rust, PHP or Go. Customize everything in Vue.",
+    "type": "library"
+}
